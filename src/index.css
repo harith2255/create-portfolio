@@ -1,0 +1,8 @@
+/* stylelint-disable at-rule-no-unknown */
+@import "tailwindcss";
+
+@layer utilities{
+  .gradient-text {
+    @apply bg-linear-to-r from-purple-400 to-blue-900 bg-clip-text text-transparent;
+  }
+}
